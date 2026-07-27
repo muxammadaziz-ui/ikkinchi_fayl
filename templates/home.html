@@ -1,0 +1,8 @@
+<h1>Fanlar</h1>
+
+{% for fan in fanlar %}
+<a href="{% url 'test' fan.id %}">
+    {{ fan.nomi }}
+</a>
+<br><br>
+{% endfor %}

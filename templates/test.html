@@ -1,0 +1,24 @@
+<h1>{{ fan.nomi }}</h1>
+
+<form>
+
+{% for savol in savollar %}
+
+<p>{{ forloop.counter }}. {{ savol.savol }}</p>
+
+{% for variant in savol.variant_set.all %}
+
+<input type="radio" name="{{ savol.id }}">
+{{ variant.javob }}
+
+<br>
+
+{% endfor %}
+
+<br>
+
+{% endfor %}
+
+<button>Yakunlash</button>
+
+</form>
